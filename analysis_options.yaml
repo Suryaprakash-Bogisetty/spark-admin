@@ -1,0 +1,14 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - web/**
+
+linter:
+  rules:
+    # App code, not a published package
+    public_member_api_docs: false
+    lines_longer_than_80_chars: false
+    # Keep Flutter's standard `ClassName(...)` constructor style
+    unnecessary_type_name_in_constructor: false
